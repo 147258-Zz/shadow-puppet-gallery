@@ -1,0 +1,1 @@
+A single elegant Chinese shadow puppet maiden character, full body, delicate headdress, flowing sleeves, translucent carved leather with red teal gold details, articulated joints, graceful dance pose, centered on warm handmade parchment background, museum artifact display quality, crisp silhouette, no text, no logos.

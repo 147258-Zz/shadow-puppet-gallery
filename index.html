@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="皮影戏非遗数字展馆：以 Web 前端技术展示中国皮影戏的历史、工艺、作品与互动问答。">
+    <title>灯影千年｜皮影戏非遗数字展馆</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="主导航">
+      <div class="container">
+        <a class="navbar-brand" href="#home" aria-label="返回首页">
+          <span class="brand-mark">影</span>
+          <span>灯影千年</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#heritage">非遗档案</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">作品展映</a></li>
+            <li class="nav-item"><a class="nav-link" href="#craft">工艺科普</a></li>
+            <li class="nav-item"><a class="nav-link" href="#story">传承故事</a></li>
+            <li class="nav-item"><a class="nav-link" href="#interaction">互动问答</a></li>
+            <li class="nav-item"><a class="nav-link" href="#team">协同记录</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+      <div class="hero-bg" role="img" aria-label="皮影戏舞台灯影背景"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center min-vh-100 py-5">
+          <div class="col-lg-7">
+            <p class="eyebrow reveal">国家级非物质文化遗产 · 中国皮影戏</p>
+            <h1 class="hero-title reveal">一盏灯，一方幕，照见千年民间戏剧。</h1>
+            <p class="hero-copy reveal">
+              皮影戏以兽皮或纸板雕镂人物，用灯光投影在幕布上表演故事，融合造型、唱腔、音乐与口传文学。本站以数字展馆形式呈现其作品、工艺与当代传承。
+            </p>
+            <div class="hero-actions reveal">
+              <a class="btn btn-gold btn-lg" href="#gallery">进入展馆</a>
+              <button class="btn btn-outline-light btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#sourceModal">查看资料来源</button>
+            </div>
+            <div class="hero-stats reveal" aria-label="项目速览数据">
+              <div>
+                <strong>2011</strong>
+                <span>列入 UNESCO 人类非遗代表作名录</span>
+              </div>
+              <div>
+                <strong>Ⅳ-91</strong>
+                <span>国家级传统戏剧类项目编号</span>
+              </div>
+              <div>
+                <strong>4</strong>
+                <span>展馆核心栏目</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block">
+            <div class="stage-card reveal">
+              <img src="assets/images/generated/puppet-warrior.png" class="img-fluid" alt="AI 生成的皮影武生角色视觉">
+              <div class="stage-card-caption">
+                <span>数字藏品样张</span>
+                <strong>武生 · 灯影造型</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="heritage" class="section heritage-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Heritage File</p>
+            <h2>非遗档案</h2>
+            <p>用信息卡片快速理解皮影戏的文化价值、表演机制与保护重点。</p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-xl-3">
+              <article class="info-card reveal">
+                <span class="info-number">01</span>
+                <h3>表演形态</h3>
+                <p>艺人操纵剪影人物，在背光幕布前完成唱念、对白、动作和音乐配合。</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="info-card reveal">
+                <span class="info-number">02</span>
+                <h3>文化功能</h3>
+                <p>它承载地方戏曲、民间信仰、历史故事和乡土礼俗，是“会讲故事的影子”。</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="info-card reveal">
+                <span class="info-number">03</span>
+                <h3>工艺核心</h3>
+                <p>选皮、制皮、描样、镂刻、敷彩、装订与操杆共同决定角色的神采。</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="info-card reveal">
+                <span class="info-number">04</span>
+                <h3>数字传播</h3>
+                <p>通过网页展陈、交互问答与 AI 辅助视觉生成，让非遗进入年轻人的日常屏幕。</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section gallery-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Digital Gallery</p>
+            <h2>作品展映</h2>
+            <p>使用 Bootstrap 轮播图与图片模态框，模拟线上展馆的浏览体验。</p>
+          </div>
+
+          <div id="shadowCarousel" class="carousel slide reveal" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#shadowCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="第 1 张"></button>
+              <button type="button" data-bs-target="#shadowCarousel" data-bs-slide-to="1" aria-label="第 2 张"></button>
+              <button type="button" data-bs-target="#shadowCarousel" data-bs-slide-to="2" aria-label="第 3 张"></button>
+            </div>
+            <div class="carousel-inner rounded-5 overflow-hidden">
+              <div class="carousel-item active">
+                <img src="assets/images/generated/hero-shadow-theater.png" class="d-block w-100" alt="皮影戏舞台演出场景">
+                <div class="carousel-caption">
+                  <h3>幕后一盏灯</h3>
+                  <p>光、幕、人偶与唱腔共同构成传统影戏空间。</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="assets/images/generated/artisan-workshop.png" class="d-block w-100" alt="皮影工坊制作场景">
+                <div class="carousel-caption">
+                  <h3>匠人手作</h3>
+                  <p>每一处镂刻都影响角色在幕布上的轮廓和气韵。</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="assets/images/generated/stage-backlight.png" class="d-block w-100" alt="皮影戏背光舞台细节">
+                <div class="carousel-caption">
+                  <h3>灯影成戏</h3>
+                  <p>背光将平面人偶转化成可叙事的动态影像。</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#shadowCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">上一张</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#shadowCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">下一张</span>
+            </button>
+          </div>
+
+          <div class="row g-4 mt-4">
+            <div class="col-sm-6 col-lg-3">
+              <button class="gallery-card reveal" type="button" data-gallery-title="旦角 · 婉转身段" data-gallery-image="assets/images/generated/puppet-maiden.png">
+                <img src="assets/images/generated/puppet-maiden.png" alt="皮影旦角角色">
+                <span>旦角 · 婉转身段</span>
+              </button>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <button class="gallery-card reveal" type="button" data-gallery-title="书生 · 文戏造型" data-gallery-image="assets/images/generated/puppet-scholar.png">
+                <img src="assets/images/generated/puppet-scholar.png" alt="皮影书生角色">
+                <span>书生 · 文戏造型</span>
+              </button>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <button class="gallery-card reveal" type="button" data-gallery-title="猴王 · 神话角色" data-gallery-image="assets/images/generated/puppet-monkey-king.png">
+                <img src="assets/images/generated/puppet-monkey-king.png" alt="皮影猴王角色">
+                <span>猴王 · 神话角色</span>
+              </button>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <button class="gallery-card reveal" type="button" data-gallery-title="武生 · 刀马精神" data-gallery-image="assets/images/generated/puppet-warrior.png">
+                <img src="assets/images/generated/puppet-warrior.png" alt="皮影武生角色">
+                <span>武生 · 刀马精神</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="craft" class="section craft-section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <div class="section-heading text-start reveal">
+                <p class="eyebrow">Craft Lab</p>
+                <h2>一件影人的诞生</h2>
+                <p>工艺科普模块采用 Bootstrap 折叠面板，展示从材料到演出的完整流程。</p>
+              </div>
+              <div class="accordion reveal" id="craftAccordion">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#craftOne" aria-expanded="true" aria-controls="craftOne">
+                      选皮与制皮
+                    </button>
+                  </h3>
+                  <div id="craftOne" class="accordion-collapse collapse show" data-bs-parent="#craftAccordion">
+                    <div class="accordion-body">传统影人多用兽皮制作，经过刮、洗、晾、压等处理，使其兼具透光度与韧性。</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#craftTwo" aria-expanded="false" aria-controls="craftTwo">
+                      描样与镂刻
+                    </button>
+                  </h3>
+                  <div id="craftTwo" class="accordion-collapse collapse" data-bs-parent="#craftAccordion">
+                    <div class="accordion-body">艺人按人物身份设计冠帽、衣纹和面相，再用刀法刻出细密花纹，形成皮影最具辨识度的线条。</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#craftThree" aria-expanded="false" aria-controls="craftThree">
+                      敷彩与装订
+                    </button>
+                  </h3>
+                  <div id="craftThree" class="accordion-collapse collapse" data-bs-parent="#craftAccordion">
+                    <div class="accordion-body">色彩常以红、黄、绿、黑等高对比颜色为主，最后用关节与操杆连接，让平面人物具备动作能力。</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#craftFour" aria-expanded="false" aria-controls="craftFour">
+                      上幕与表演
+                    </button>
+                  </h3>
+                  <div id="craftFour" class="accordion-collapse collapse" data-bs-parent="#craftAccordion">
+                    <div class="accordion-body">影人在灯光与幕布之间被操纵，配合唱腔、乐队和口白，完成一场完整的民间戏剧。</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="craft-visual reveal">
+                <img src="assets/images/generated/process-craft-steps.png" class="img-fluid" alt="皮影制作流程图">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="section story-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Living Heritage</p>
+            <h2>传承人故事</h2>
+            <p>非遗保护不只保护“物”，更保护持续实践、教学和再创造的人。</p>
+          </div>
+
+          <ul class="nav nav-pills justify-content-center story-tabs reveal" id="storyTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="maker-tab" data-bs-toggle="pill" data-bs-target="#maker" type="button" role="tab" aria-controls="maker" aria-selected="true">造型匠人</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="performer-tab" data-bs-toggle="pill" data-bs-target="#performer" type="button" role="tab" aria-controls="performer" aria-selected="false">操影艺人</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="teacher-tab" data-bs-toggle="pill" data-bs-target="#teacher" type="button" role="tab" aria-controls="teacher" aria-selected="false">校园传播</button>
+            </li>
+          </ul>
+
+          <div class="tab-content story-panel reveal" id="storyTabsContent">
+            <div class="tab-pane fade show active" id="maker" role="tabpanel" aria-labelledby="maker-tab" tabindex="0">
+              <div class="row align-items-center g-4">
+                <div class="col-lg-5">
+                  <img src="assets/images/generated/artisan-workshop.png" class="img-fluid rounded-4" alt="皮影匠人在工坊制作影人">
+                </div>
+                <div class="col-lg-7">
+                  <h3>刀尖上的角色塑造</h3>
+                  <p>造型匠人需要理解戏曲行当、服饰纹样和灯光透视。一个角色能不能“活”起来，往往由关节位置、镂空比例和线条节奏决定。</p>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="performer" role="tabpanel" aria-labelledby="performer-tab" tabindex="0">
+              <div class="row align-items-center g-4">
+                <div class="col-lg-5">
+                  <img src="assets/images/generated/stage-backlight.png" class="img-fluid rounded-4" alt="皮影艺人幕后操纵表演">
+                </div>
+                <div class="col-lg-7">
+                  <h3>一人多角的幕后功夫</h3>
+                  <p>操影艺人常要同时完成动作、节奏和口白配合。手上是影人，眼里是幕布，心里是观众能读懂的故事。</p>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="teacher" role="tabpanel" aria-labelledby="teacher-tab" tabindex="0">
+              <div class="row align-items-center g-4">
+                <div class="col-lg-5">
+                  <img src="assets/images/generated/quiz-shadow-cards.png" class="img-fluid rounded-4" alt="皮影知识问答视觉">
+                </div>
+                <div class="col-lg-7">
+                  <h3>把非遗带进课堂和网页</h3>
+                  <p>通过课程展演、社团工作坊、短视频与网页互动，皮影戏可以从“看一次演出”变成“持续了解、参与和传播”。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="interaction" class="section interaction-section">
+        <div class="container">
+          <div class="quiz-shell reveal">
+            <div class="quiz-visual">
+              <img src="assets/images/generated/quiz-shadow-cards.png" alt="皮影知识问答灯影卡片">
+            </div>
+            <div class="quiz-content">
+              <p class="eyebrow">Interactive Quiz</p>
+              <h2>皮影知识小问答</h2>
+              <p id="quizQuestion" class="quiz-question">点击开始，测试你对皮影戏的了解。</p>
+              <div id="quizOptions" class="quiz-options" aria-live="polite"></div>
+              <div class="progress quiz-progress" role="progressbar" aria-label="答题进度" aria-valuemin="0" aria-valuemax="100">
+                <div id="quizProgress" class="progress-bar" style="width: 0%"></div>
+              </div>
+              <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+              <button id="quizStart" class="btn btn-gold" type="button">开始答题</button>
+              <button id="stageLight" class="btn btn-outline-light" type="button">点亮舞台</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="team" class="section team-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">AI Collaboration</p>
+            <h2>团队分工与 AI 协同</h2>
+            <p>对应课程要求，保留项目拆解、视觉生成、代码实现和测试部署的过程记录。</p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <article class="role-card reveal">
+                <h3>组长 / 项目统筹</h3>
+                <p><strong>张林</strong>：负责需求拆解、进度规划、风险检查、AI 协同规范和最终交付清单。</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <article class="role-card reveal">
+                <h3>内容与 UI 设计</h3>
+                <p><strong>蒋雪峰</strong>：负责非遗资料整理、栏目文案、视觉风格规划和 AI 生成素材筛选。</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <article class="role-card reveal">
+                <h3>前端开发</h3>
+                <p><strong>陶海龙</strong>：负责 HTML/CSS/JS 分离实现、Bootstrap 组件复用和响应式适配。</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <article class="role-card reveal">
+                <h3>测试与部署</h3>
+                <p><strong>廖志伟</strong>：负责兼容性测试、GitHub Pages 发布、README 文档和答辩材料整理。</p>
+              </article>
+            </div>
+          </div>
+
+          <form id="messageForm" class="message-form reveal" novalidate>
+            <h3>给展馆留言</h3>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label for="visitorName" class="form-label">姓名</label>
+                <input id="visitorName" class="form-control" type="text" placeholder="请输入姓名" required>
+                <div class="invalid-feedback">请填写姓名。</div>
+              </div>
+              <div class="col-md-4">
+                <label for="visitorRole" class="form-label">身份</label>
+                <select id="visitorRole" class="form-select" required>
+                  <option value="">请选择</option>
+                  <option>学生</option>
+                  <option>老师</option>
+                  <option>非遗爱好者</option>
+                </select>
+                <div class="invalid-feedback">请选择身份。</div>
+              </div>
+              <div class="col-md-4">
+                <label for="visitorTopic" class="form-label">最感兴趣栏目</label>
+                <select id="visitorTopic" class="form-select" required>
+                  <option value="">请选择</option>
+                  <option>作品展映</option>
+                  <option>工艺科普</option>
+                  <option>互动问答</option>
+                </select>
+                <div class="invalid-feedback">请选择栏目。</div>
+              </div>
+              <div class="col-12">
+                <label for="visitorMessage" class="form-label">留言内容</label>
+                <textarea id="visitorMessage" class="form-control" rows="4" placeholder="写下你对皮影戏数字传播的建议" required></textarea>
+                <div class="invalid-feedback">请填写留言内容。</div>
+              </div>
+            </div>
+            <button class="btn btn-gold mt-3" type="submit">提交留言</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div>
+          <strong>灯影千年｜皮影戏非遗数字展馆</strong>
+          <p>Web 前端开发技术课程作品。图片为 GPT Image 2 辅助生成，文本资料参考 UNESCO 与中国非遗数字博物馆。</p>
+        </div>
+        <a href="#home" class="back-top">返回顶部</a>
+      </div>
+    </footer>
+
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content gallery-modal">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="galleryModalTitle">作品预览</h2>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="关闭"></button>
+          </div>
+          <div class="modal-body">
+            <img id="galleryModalImage" src="assets/images/generated/puppet-maiden.png" class="img-fluid" alt="放大的皮影角色图片">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="sourceModal" tabindex="-1" aria-labelledby="sourceModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content source-modal">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="sourceModalTitle">资料与素材来源</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭"></button>
+          </div>
+          <div class="modal-body">
+            <p>非遗基础信息参考 UNESCO “Chinese shadow puppetry” 条目、中国非物质文化遗产网相关皮影戏项目页。</p>
+            <p>页面视觉素材由 GPT Image 2 生成，prompt 保存在 <code>output/prompts/</code>，图片保存在 <code>assets/images/generated/</code>。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="messageToast" class="toast text-bg-dark" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">留言已记录</strong>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="关闭"></button>
+        </div>
+        <div class="toast-body">感谢你的建议，非遗传播需要更多年轻人的参与。</div>
+      </div>
+    </div>
+
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+A single ornate Chinese shadow puppet inspired by a mythic monkey king archetype, full body, dynamic leaping pose, golden headpiece, staff, translucent carved leather, red gold black pigments, articulated joints, centered on warm parchment background, museum artifact display, crisp silhouette. Original cultural archetype, no copyrighted character details, no text, no logos.

@@ -1,0 +1,1 @@
+A single ornate Chinese shadow puppet warrior character, full body, side-facing theatrical pose, translucent carved leather texture, red gold black pigments, articulated joints, spear and flowing opera costume, photographed against warm handmade parchment background, museum object display quality, crisp silhouette, centered composition, no text, no logos.

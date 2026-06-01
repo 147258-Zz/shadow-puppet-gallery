@@ -1,0 +1,1 @@
+Seamless-feeling handmade parchment background texture for a Chinese shadow puppetry website, warm rice paper fibers, faint cloud motifs, subtle carved leather shadow patterns, low contrast, amber cream and aged gold tones, enough calm area for readable web text overlay. No readable text, no logos, no central subject.

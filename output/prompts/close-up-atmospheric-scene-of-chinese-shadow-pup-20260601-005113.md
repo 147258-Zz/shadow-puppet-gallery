@@ -1,0 +1,1 @@
+Close-up atmospheric scene of Chinese shadow puppetry performance behind a translucent screen, visible bamboo rods and puppet silhouettes, strong warm backlight, handmade parchment texture, abstract opera figures, rich red curtains, theatrical smoke, shallow focus, cinematic heritage exhibition mood. No readable text, no logos.

@@ -1,0 +1,1 @@
+A single refined Chinese shadow puppet scholar character, full body, side-facing, long robe, folding fan, calm elegant gesture, translucent carved leather with ink black, jade green, muted gold and cinnabar accents, articulated joints, centered on warm parchment background, museum object display quality, no text, no logos.
